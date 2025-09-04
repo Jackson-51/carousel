@@ -1,0 +1,151 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width:100%;
+    background-color: #264653;
+    font-family:'Noto Sans', sans-serif;
+    color: white;
+    transition: all 0.5s linear 0.3s;
+}
+
+.container{
+    display: flex;
+    width:50%;
+    flex-direction:column;
+    justify-content: center;
+    grid-gap:20px;
+    padding:20px 30px;
+    border-radius: 20px; 
+    box-shadow: 0px 2px 50px 16px rgba(33,33,33,0.46);
+}
+
+nav{
+    display: flex;
+    align-items: center;
+    justify-content:space-between;
+}
+
+nav .left{
+    display: flex;
+    align-items: center;
+    grid-gap:20px;
+    font-size:13px;
+}
+
+nav .right{
+    display: flex;
+    align-items: center;
+    grid-gap:10px;
+}
+
+.right i:nth-child(2){
+    position: relative;
+}
+
+.right i:nth-child(2)::after{
+    content: '2';
+    width:15px;
+    height:15px;
+    position:absolute;
+    right:-8px;
+    top:-8px;
+    background-color:red;
+    border-radius:50%;
+    font-size: 10px;
+    display:flex;
+    justify-content: center;
+    align-items:center;
+}
+
+.images{
+    display: flex;
+    align-items:center;
+    justify-content:center;
+    grid-gap: 10px;
+    overflow: hidden;
+}
+
+.images div{
+    height: 100%;
+    overflow: hidden;
+    border-radius: 40px;
+    transition:all 0.5s linear;
+    flex-basis: 100px;
+    position: relative;
+}
+ 
+.images div img{
+    display: flex;
+    align-items: flex-start;
+    height: 320px;
+    width:100%;
+    object-fit: cover;
+}
+
+.images div:hover{
+    flex-basis: 70%;
+}
+
+.images div .about{
+    position:absolute;
+    width: inherit;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content:flex-end;
+    grid-gap:5px;
+    padding:10px;
+    transition: all 0.5s linear 0.5s;
+}
+.about *{
+    opacity: 0;
+    transform: translateX(20px);
+}
+.images div:hover .about *{
+    opacity:1;
+    transition: all 0.5s linear 0.5s;
+    transform: translateX(0);
+}
+.images div:hover .about{
+    background-image:linear-gradient(180deg, transparent, rgba(0, 0, 0, 0.795));
+}
+.about b{
+    font-size: 15px;
+}
+.about p{
+    font-size: 10px;
+    padding-bottom: 20px;
+    color:#ffffffb2;
+}
+
+.container .foot{
+    display:flex;
+    justify-content: space-between;
+    align-items:center;
+}
+.foot .one{
+    display: flex;
+    flex-direction: column;
+    grid-gap:10px;
+}
+.one b{
+    font-size: 15px;
+}
+.one p{
+    color: #ffffff36;
+    font-size: 10px;
+}
+.foot .two{
+    width: 50%;
+    font-size: 10px;
+    color:#ffffff75;
+}
